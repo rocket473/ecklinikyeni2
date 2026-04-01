@@ -1,0 +1,471 @@
+/* ============================================================
+   HİZMETLER SAYFASI
+   JS Class'larıyla Birebir Eşleştirilmiş
+   ============================================================ */
+
+/* ─── Sayfa Wrapper ─── */
+.hizmetler-page-fixed-container {
+  width: 100%;
+  overflow-x: hidden;
+  background: var(--global-bg);
+}
+
+/* ─── Hero Video Wrapper ─── */
+.hizmetler-fixed-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 600px;
+  overflow: hidden;
+}
+
+/* Video */
+.hizmetler-image-fixed {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100vw;
+  height: 177.77vw; /* 9:16 ratio for vertical video */
+  min-height: 100vh;
+  min-width: 56.25vh; /* 9:16 ratio for vertical video */
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  border: none;
+}
+
+/* Sinematik overlay */
+.hizmetler-overlay-fixed {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom,
+      rgba(0, 0, 0, 0.25) 0%,
+      rgba(0, 0, 0, 0.05) 45%,
+      rgba(0, 0, 0, 0.65) 100%);
+  z-index: 1;
+}
+
+/* Hero Text Bloğu */
+.hizmetler-text-fixed {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #ffffff;
+  z-index: 2;
+  width: 90%;
+  max-width: 900px;
+  pointer-events: all;
+}
+
+.hizmetler-text-fixed h1 {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 900;
+  font-size: clamp(2.8rem, 8vw, 5.5rem);
+  line-height: 1.06;
+  margin-bottom: 18px;
+  letter-spacing: -0.04em;
+  text-shadow: 0 8px 40px rgba(0, 0, 0, 0.55);
+  color: #ffffff;
+}
+
+.hizmetler-text-fixed p {
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  opacity: 0.90;
+  text-shadow: 0 4px 16px rgba(0, 0, 0, 0.40);
+  margin: 0 auto;
+  max-width: 700px;
+}
+
+/* Scroll Down Butonu */
+.scroll-down-button-fixed {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 28px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 99px;
+  color: #fff;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.20);
+}
+
+.scroll-down-button-fixed p {
+  margin: 0;
+  font-size: 1rem;
+  opacity: 1;
+  text-shadow: none;
+}
+
+.scroll-down-button-fixed:hover {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 32px rgba(7, 180, 180, 0.35);
+}
+
+/* ─── Progress Bar ─── */
+.progress-bar-vertical-fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 3px;
+  background: linear-gradient(to bottom, var(--primary-color), var(--primary-lt, #22d3ee));
+  z-index: 9999;
+  transition: opacity 0.3s ease;
+  border-radius: 0 2px 2px 0;
+}
+
+/* ─── Liste Arkaplanı ─── */
+.hizmetler-list-background {
+  background: var(--global-bg);
+  padding-top: 72px;
+  position: relative;
+  z-index: 5;
+}
+
+/* ─── Intro Section ─── */
+.hizmetler-intro-section {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 64px;
+  padding: 0 32px;
+}
+
+.intro-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  background: var(--primary-glow, rgba(7, 180, 180, 0.10));
+  border: 1px solid var(--primary-glow-md, rgba(7, 180, 180, 0.22));
+  color: var(--primary-color);
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.hizmetler-intro-section h2 {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 900;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  color: var(--global-text);
+  margin-bottom: 14px;
+  letter-spacing: -0.03em;
+}
+
+.hizmetler-intro-section p {
+  font-size: 1.1rem;
+  color: var(--global-text-muted);
+  line-height: 1.7;
+}
+
+/* ─── Feature Cards Grid ─── */
+.hizmetler-features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1300px;
+  margin: 0 auto 80px;
+  padding: 0 40px;
+}
+
+.feature-card {
+  background: var(--global-card-bg);
+  border: 1px solid var(--global-border);
+  border-radius: 20px;
+  padding: 36px 28px;
+  text-align: center;
+  box-shadow: var(--shadow-sm, 0 4px 12px rgba(0, 0, 0, 0.07));
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--primary-color);
+  background: var(--global-bg-alt);
+  box-shadow: 0 20px 48px var(--primary-glow-md, rgba(7, 180, 180, 0.15));
+}
+
+.feature-icon {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 18px;
+  color: var(--primary-color);
+}
+
+.feature-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.feature-card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--global-text);
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  font-size: 0.9rem;
+  color: var(--global-text-muted);
+  line-height: 1.65;
+}
+
+/* ─── Liste Başlığı ─── */
+.list-title {
+  text-align: center;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 900;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  color: var(--global-text);
+  margin-bottom: 64px;
+  letter-spacing: -0.03em;
+}
+
+/* ─── Timeline Container ─── */
+.hizmetler-list-scrollable {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px 100px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+/* ─── Timeline Container (Sadece Kartlar) ─── */
+.hizmetler-timeline-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+  width: 100%;
+}
+
+/* Dikey çizgi — Artık sadece kartların etrafını saran div'den başlıyor */
+.hizmetler-timeline-wrapper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  height: 100%;
+  width: 2px; /* Çizgi inceltildi, dark mode stiline çekildi */
+  background: #07b4b4 !important; /* Değişken yerine sabit renk ile her iki modda aynı olması sağlandı */
+  transform: translateX(-50%);
+  opacity: 0.25 !important; /* Karanlık moddaki o hafif ve şık görünüm aydınlık moda da sabitlendi */
+  z-index: 1;      
+  box-shadow: none;
+  pointer-events: none;
+}
+
+/* ─── Hizmet Kartı ─── */
+.hizmetler-item-card {
+  width: 46%;
+  background: var(--global-card-bg);
+  border: 1px solid var(--global-border);
+  border-radius: 24px;
+  padding: 36px;
+  box-shadow: var(--shadow-md, 0 8px 24px rgba(0, 0, 0, 0.09));
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.hizmetler-item-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--primary-color);
+  box-shadow: 0 20px 48px var(--primary-glow-md, rgba(7, 180, 180, 0.15));
+  background: var(--global-bg-alt);
+}
+
+/* Timeline yatay konumlar */
+.hizmetler-item-card.left {
+  align-self: flex-start;
+  margin-right: 50%;
+}
+
+.hizmetler-item-card.right {
+  align-self: flex-end;
+  margin-left: 50%;
+}
+
+/* Nokta */
+.hizmetler-item-card::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--primary-color);
+  border: 3px solid var(--global-bg);
+  box-shadow: 0 0 0 2px var(--primary-color);
+  transform: translateY(-50%);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hizmetler-item-card.left::after {
+  right: -38px;
+}
+
+.hizmetler-item-card.right::after {
+  left: -38px;
+}
+
+.hizmetler-item-card:hover::after {
+  transform: translateY(-50%) scale(1.3);
+  box-shadow: 0 0 0 4px var(--primary-glow-md, rgba(7, 180, 180, 0.22));
+}
+
+/* ─── Hizmet İçeriği ─── */
+.hizmetler-item-image-card {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 24px;
+}
+
+.hizmetler-item-content h2 {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 1.4rem;
+  color: var(--global-text);
+  margin-bottom: 10px;
+  letter-spacing: -0.02em;
+}
+
+.hizmetler-item-content>p {
+  font-size: 0.9rem;
+  color: var(--global-text-muted);
+  line-height: 1.65;
+  margin-bottom: 16px;
+}
+
+/* Faydalar listesi */
+.hizmet-benefits {
+  margin-bottom: 20px;
+}
+
+.hizmet-benefits h4 {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--primary-color);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 8px;
+}
+
+.hizmet-benefits ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hizmet-benefits li {
+  font-size: 0.86rem;
+  color: var(--global-text-muted);
+  padding-left: 16px;
+  position: relative;
+  line-height: 1.5;
+}
+
+.hizmet-benefits li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--primary-color);
+  font-weight: 700;
+  font-size: 0.82rem;
+}
+
+/* Detay Butonu */
+.hizmet-button-container {
+  margin-top: 8px;
+}
+
+.hizmet-detay-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 28px;
+  background-color: var(--primary-color) !important;
+  color: #000000 !important;
+  /* Yazı rengi siyah yapıldı */
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  font-family: 'Outfit', sans-serif;
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 4px 14px var(--primary-glow-md, rgba(7, 180, 180, 0.22));
+  border: none !important;
+}
+
+.hizmet-detay-button:hover {
+  background-color: var(--primary-dk, #0e7490) !important;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px var(--primary-glow-lg, rgba(7, 180, 180, 0.32));
+  color: #000000 !important;
+  /* Hover durumunda da siyah kalması için */
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 900px) {
+  .hizmetler-features-grid {
+    grid-template-columns: 1fr 1fr;
+    padding: 0 24px;
+  }
+
+  .hizmetler-text-fixed h1 {
+    font-size: 2.6rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .hizmetler-fixed-wrapper {
+    height: 80vh;
+  }
+
+  .hizmetler-features-grid {
+    grid-template-columns: 1fr;
+    padding: 0 20px;
+  }
+
+  .hizmetler-list-scrollable {
+    padding: 0 20px 80px;
+    gap: 36px;
+  }
+
+  .hizmetler-timeline-wrapper::before {
+    left: 18px;
+    width: 2px;
+  }
+
+  .hizmetler-item-card {
+    width: calc(100% - 36px);
+    margin-left: 36px !important;
+    margin-right: 0 !important;
+  }
+
+  .hizmetler-item-card.left::after,
+  .hizmetler-item-card.right::after {
+    left: -26px;
+    right: auto;
+  }
+
+  .hizmetler-features-grid {
+    margin-bottom: 56px;
+  }
+}

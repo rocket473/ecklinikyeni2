@@ -1,0 +1,90 @@
+{
+  "dis-cekimi": {
+    "title": "Tooth Extraction",
+    "description": "We perform safe and painless extraction of teeth that cannot be saved.",
+    "benefits": [
+      "Eliminates pain and infection.",
+      "Helps preserve tooth alignment.",
+      "Comfortable treatment with advanced technology."
+    ],
+    "detay": "Tooth extraction is the process of removing teeth from the mouth that cannot be saved. In our clinic, we perform this procedure with modern anesthesia techniques and precise surgical methods as painlessly and comfortably as possible for you. We provide special recommendations to speed up the post-extraction healing process and prevent possible complications.",
+    "benefitsDescription": "Tooth extraction not only eliminates pain but also protects your general oral health by preventing the spread of infection. It plays an important role especially in preparation for orthodontic treatment or in providing space for prosthetic applications. Thanks to modern techniques, the post-treatment healing process is quite fast and comfortable."
+  },
+  "dis-dolgusu": {
+    "title": "Dental Filling",
+    "description": "We restore the function of the tooth by treating cavities with aesthetic and durable composite fillings.",
+    "benefits": [
+      "Aesthetic appearance with natural tooth color.",
+      "Stops the progression of decay.",
+      "Long-lasting and durable solution."
+    ],
+    "detay": "Dental filling is the cleaning of decayed tooth tissue and filling the resulting cavity with biocompatible materials suitable for the natural structure and color of the tooth. Thanks to aesthetic composite fillings, the treated tooth maintains its natural appearance and continues to perform its chewing function completely. Cavities detected early are treated with fillings, preventing further damage to the tooth and avoiding the need for more complex procedures like root canal treatment.",
+    "benefitsDescription": "Dental filling prevents tooth loss by ensuring that cavities are treated at an early stage. Aesthetic fillings restore the function of your tooth without compromising its natural appearance. This way, you both have healthy chewing ability and the aesthetic integrity of your smile is preserved. Regular check-ups can extend the life of your fillings."
+  },
+  "dis-beyazlatma": {
+    "title": "Teeth Whitening",
+    "description": "We give your smile a whiter and brighter look with office and home type whitening options.",
+    "benefits": [
+      "Fast and visible results.",
+      "Increases self-confidence.",
+      "Professional and safe application."
+    ],
+    "detay": "Teeth whitening (bleaching) is a procedure that gives teeth a whiter and more aesthetic appearance by cleaning stains accumulated in the pores on the tooth surface. In our clinic, you can get fast results with dentist-controlled office whitening or perform safe whitening at home with custom-prepared molds. This procedure brightens your smile, helping you gain a more positive and self-confident appearance in social life.",
+    "benefitsDescription": "Teeth whitening is an effective method that instantly transforms your smile and boosts your self-confidence. It provides a whiter and younger appearance by cleaning stains from coffee, tea, cigarettes, etc. Our professional applications provide reliable and long-lasting results without damaging tooth enamel."
+  },
+  "implant-tedavisi": {
+    "title": "Implant Treatment",
+    "description": "We offer permanent and aesthetic solutions with titanium screws placed in the jawbone for missing teeth.",
+    "benefits": [
+      "The closest alternative to natural teeth.",
+      "Restores chewing function.",
+      "A long-term and reliable investment."
+    ],
+    "detay": "Implant treatment consists of artificial tooth roots made of titanium placed in the jawbone to replace missing teeth. Thanks to the porcelain crowns placed on these screws, a result indistinguishable from natural teeth is obtained both aesthetically and functionally. Implants are applied without damaging adjacent teeth, prevent jawbone resorption, and offer a permanent solution that will last a lifetime.",
+    "benefitsDescription": "Implants are the most modern and permanent solution for replacing missing teeth. They completely restore your chewing function by offering a natural tooth feel and appearance. They also help protect your facial structure by preventing jawbone resorption and provide trouble-free use for many years."
+  },
+  "kanal-tedavi-uygulamasi": {
+    "title": "Root Canal Treatment",
+    "description": "The infected tooth pulp is cleaned, saving the tooth and ending the pain.",
+    "benefits": [
+      "Prevents tooth extraction.",
+      "Stops the spread of infection.",
+      "Permanently relieves pain."
+    ],
+    "detay": "Root canal treatment is a procedure applied in cases where the pulp tissue, containing nerves and blood vessels inside the tooth, is infected. The infected pulp tissue is removed, the canals are disinfected, and filled with biocompatible materials. Thus, the tooth is saved without extraction and continues to perform its function with a filling or crown.",
+    "benefitsDescription": "Root canal treatment is the most effective way to save an infected tooth. It allows you to keep your natural tooth in your mouth by preventing extraction. After treatment, pain and infection are completely eliminated, and the shifting of adjacent teeth is prevented. With proper care, the treated tooth can be used healthily for years."
+  },
+  "protez-uygulamalari": {
+    "title": "Prosthetic Applications",
+    "description": "We offer fixed or removable prosthesis options that restore function and aesthetics in multiple tooth losses.",
+    "benefits": [
+      "Improves speaking and chewing.",
+      "Supports facial aesthetics.",
+      "Designed specifically for the individual."
+    ],
+    "detay": "Prosthesis consists of artificial materials placed in place of lost teeth and surrounding tissues. Fixed (crown-bridge) or removable prostheses can be planned in cases of multiple tooth loss. Modern prostheses give satisfying results in terms of aesthetics and function, helping patients regain their chewing and speaking abilities and achieve a younger, healthier facial appearance.",
+    "benefitsDescription": "Prosthetic applications solve aesthetic and functional problems caused by missing teeth. They increase your quality of life by restoring your chewing and speaking abilities. They also support your facial aesthetics by preventing facial sagging. Our custom design prostheses offer comfortable and natural use."
+  },
+  "cocuk-dis-tedavisi": {
+    "title": "Children's Dental Treatment",
+    "description": "With our pedodontics specialists, we protect children's dental health and give them an experience without fear of the dentist.",
+    "benefits": [
+      "Prevents cavities with protective applications.",
+      "Offers a fun and positive environment.",
+      "Instills healthy dental habits."
+    ],
+    "detay": "Pedodontics (Children's Dentistry) is a specialty branch aimed at protecting the health of children's primary and permanent teeth from infancy to adolescence. In our clinic, treatments are carried out in an environment full of games and fun, with a special approach so that children do not experience fear of the dentist. Tooth decay is prevented with protective treatments such as fluoride application and fissure sealants, and healthy oral hygiene habits are instilled.",
+    "benefitsDescription": "Children's dental treatment protects children's oral and dental health, preventing future dental problems. Correct oral hygiene habits acquired at an early age lay the foundation for a lifetime of healthy smiles. The child-friendly environment in our clinic makes our little patients' dentist experience pleasant."
+  },
+  "dis-teli-uygulamasi": {
+    "title": "Braces Application",
+    "description": "We provide both an aesthetic smile and a healthy jaw structure by correcting crooked teeth.",
+    "benefits": [
+      "Provides an aesthetic and straight smile.",
+      "Corrects chewing and speaking.",
+      "Makes teeth cleaning easier."
+    ],
+    "detay": "Orthodontic treatment (braces) aims to provide both an aesthetic smile and healthy chewing function by correcting crooked teeth and incompatible jaw relationships. Many different treatment options like metal brackets, clear aligners, or porcelain brackets are available. Correctly aligned teeth reduce the risk of gum diseases and decay because they can be cleaned more easily, in addition to aesthetic benefits.",
+    "benefitsDescription": "Braces application not only provides an aesthetic smile but also improves chewing function by ensuring correct alignment of teeth and prevents jaw joint problems. Smooth teeth reduce the risk of decay and gum disease as they can be cleaned more easily. The healthy and aesthetic smile obtained at the end of treatment increases your self-confidence."
+  }
+}

@@ -1,0 +1,205 @@
+/* ============================================================
+   İLETİŞİM (CONTACT) SAYFASI
+   ============================================================ */
+
+.contact-page-wrapper {
+  background: var(--global-bg);
+  min-height: 100vh;
+  font-family: 'Outfit', sans-serif;
+}
+
+/* ─── Hero ─── */
+.contact-hero {
+  position: relative;
+  height: 75vh;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.contact-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('./resimler/banner.webp');
+  background-size: cover;
+  background-position: center;
+}
+
+.contact-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, rgba(0,0,0,0.30) 0%, rgba(0,0,0,0.10) 50%, var(--global-bg) 100%),
+    radial-gradient(ellipse at center, transparent 30%, rgba(0,0,0,0.30) 100%);
+  z-index: 1;
+}
+
+.contact-hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+  padding: 0 24px;
+  max-width: 900px;
+}
+
+.contact-hero-content h1 {
+  font-size: clamp(2.8rem, 9vw, 5.5rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  margin-bottom: 16px;
+  text-shadow: 0 8px 40px rgba(0,0,0,0.50);
+  color: #fff;
+}
+
+.contact-hero-content p {
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  opacity: 0.90;
+  text-shadow: 0 4px 16px rgba(0,0,0,0.40);
+}
+
+/* ─── Container ─── */
+.contact-container {
+  max-width: 1400px;
+  margin: -90px auto 0; /* Margin-bottom kaldırıldı, padding eklendi */
+  padding: 0 48px 100px; /* Alttaki boşluk margin yerine padding ile verildi */
+  position: relative;
+  z-index: 10;
+}
+
+/* ─── Grid ─── */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.8fr;
+  gap: 36px;
+  align-items: start;
+}
+
+/* ─── Info Cards ─── */
+.contact-info-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.info-card-modern {
+  background: var(--global-card-bg);
+  border: 1px solid var(--global-border);
+  padding: 24px 28px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  box-shadow: var(--shadow-sm, 0 4px 12px rgba(0,0,0,0.07));
+  transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+}
+
+.info-card-modern:hover {
+  transform: translateX(8px);
+  border-color: var(--primary-color);
+  box-shadow: 0 12px 40px var(--primary-glow-md, rgba(7,180,180,0.15));
+}
+
+.icon-wrapper {
+  width: 52px; height: 52px;
+  background: #0dd6d6; /* Kararlı ve parlak mavi tonu sabitlendi */
+  border: 1px solid #0dd6d6;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 12px rgba(13, 214, 214, 0.25);
+  position: relative;
+  z-index: 1;
+}
+
+.icon-wrapper i,
+.icon-wrapper svg {
+  color: #ffffff !important;
+  fill: #ffffff !important;
+  font-family: "Font Awesome 5 Free", "Font Awesome 5 Pro", sans-serif !important;
+  font-weight: 900 !important;
+  font-style: normal;
+  font-size: 1.4rem;
+  display: block;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.info-card-modern:hover .icon-wrapper {
+  transform: scale(1.1);
+  box-shadow: 0 8px 24px var(--primary-glow-lg, rgba(7,180,180,0.35));
+}
+
+.info-details h3 {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--primary-color);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 5px;
+}
+
+.info-details address,
+.contact-link {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--global-text);
+  font-style: normal;
+  text-decoration: none;
+  line-height: 1.55;
+  transition: color 0.2s ease;
+}
+
+.contact-link:hover { color: var(--primary-color); }
+
+.working-hours-mini p {
+  font-weight: 600;
+  color: var(--global-text);
+  font-size: 0.95rem;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.working-hours-mini span {
+  color: var(--global-text-muted);
+  font-weight: 400;
+  font-size: 0.9rem;
+}
+
+/* ─── Harita ─── */
+.contact-map-wrapper {
+  background: var(--global-card-bg);
+  border: 1px solid var(--global-border);
+  border-radius: 28px;
+  padding: 16px;
+  box-shadow: var(--shadow-lg, 0 20px 48px rgba(0,0,0,0.11));
+  height: 580px;
+  overflow: hidden;
+}
+
+.google-map {
+  width: 100%;
+  height: 100%;
+  border-radius: 18px;
+  border: none;
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 992px) {
+  .contact-grid { grid-template-columns: 1fr; }
+  .contact-hero  { height: 60vh; }
+  .contact-container { margin-top: -60px; }
+  .contact-map-wrapper { height: 380px; }
+}
+
+@media (max-width: 640px) {
+  .contact-container { padding: 0 20px; }
+  .contact-hero { height: 55vh; }
+  .info-card-modern { padding: 18px 20px; }
+  .contact-map-wrapper { height: 300px; }
+}

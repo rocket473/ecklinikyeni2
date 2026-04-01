@@ -1,0 +1,247 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "contact": "Contact",
+    "phone": "Phone"
+  },
+  "home": {
+    "bannerTitle": "Take your dental health seriously",
+    "bannerSubtitle": "We offer a wide range of services for all your dental needs.",
+    "moreInfo": "Learn more"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "We are with you with our professional dental care and treatment services.",
+    "scrollDown": "Scroll down",
+    "whyChooseTitle": "Why Choose Us?",
+    "whyChooseDesc": "We combine modern technology and expert perspective on the way to a healthy smile.",
+    "feature1Title": "Patient-Centric Approach",
+    "feature1Desc": "We create personalized treatment plans by listening to the expectations and needs of each patient. Your comfort and satisfaction are essential for us.",
+    "feature2Title": "Advanced Technology",
+    "feature2Desc": "We use the latest digital imaging systems and modern dental equipment to increase accuracy and comfort in our diagnosis and treatment processes.",
+    "feature3Title": "Hygiene and Safety",
+    "feature3Desc": "International standard sterilization protocols are applied in our clinic. We provide a safe environment for the health of you and your loved ones.",
+    "allServices": "Our Comprehensive Treatments",
+    "benefits": "Benefits",
+    "detail": "Detailed Information",
+    "interactiveTitle": "Dynamic Treatment Guide",
+    "interactiveSubtitle": "Start Exploring",
+    "interactiveDesc": "Click on the area representing your oral health concern to see the best treatment for you.",
+    "mapInstruction": "Select areas on the model to view details."
+  },
+  "contact": {
+    "email": "Email",
+    "emailAddress": "info@ecklinik.com",
+    "title": "Contact Us",
+    "subtitle": "Reach us with the information below",
+    "addressTitle": "Address",
+    "phone": "Phone",
+    "monFri": "Monday - Friday",
+    "monSat": "Monday - Saturday",
+    "hoursWeekday": "09:00 - 18:00",
+    "hoursMonSat": "10:00 - 18:00",
+    "saturday": "Saturday",
+    "hoursSaturday": "09:00 - 15:00",
+    "sunday": "Sunday",
+    "closed": "Closed",
+    "openNow": "Contact Us",
+    "closedNow": "We're Closed Now",
+    "closedSunday": "We're Closed",
+    "hoursClosedSunday": "We're closed on Sundays",
+    "mapTitle": "Clinic Location"
+  },
+  "geri": "Back",
+  "ileri": "Forward",
+  "footer": {
+    "contact": "Contact",
+    "address": "Şirinyalı Mah. 1492.sokak No:2",
+    "city": "Muratpaşa / Antalya",
+    "workingHours": "Working Hours",
+    "monFri": "Mon - Fri: 09:00 - 18:00",
+    "saturday": "Sat: 10:00 - 15:00",
+    "sunday": "Sun: Closed",
+    "services": "Our Services",
+    "implant": "Implant",
+    "zirkonyum": "Zirconium",
+    "ortodonti": "Orthodontics",
+    "beyazlatma": "Whitening",
+    "disCekimi": "Tooth Extraction",
+    "dolgu": "Filling",
+    "socialMedia": "Social Media",
+    "companyName": "Engin Çetin Clinic",
+    "rights": "© 2025 Engin Çetin Clinic • All rights reserved",
+    "developers": "Developers"
+  },
+  "about": {
+    "bannerTitle": "Your Smile, Our Signature",
+    "bannerSubtitle": "World-class dental health service in the heart of Antalya. As Engin Çetin Clinic, we combine aesthetics and function to give you the most natural smile.",
+    "founderTitle": "Our Founder: Dt. Engin Çetin",
+    "founderQuote": "\"A healthy smile is not just an aesthetic matter, but also a reflection of self-confidence and quality of life. Our goal is for every patient to leave our clinic happy and healthy.\"",
+    "founderDesc": "Graduated from Istanbul University Faculty of Dentistry, Dt. Engin Çetin has over 15 years of experience in aesthetic dentistry and implantology. He has participated in many advanced training programs both at home and abroad, and has adopted the principle of providing the best treatment to his patients by closely following current technologies. With an approach that always prioritizes patient satisfaction, he offers personalized treatment solutions at Engin Çetin Clinic.",
+    "expertiseTitle": "Our Expertise Areas",
+    "expertise1": "Advanced Implant Surgery",
+    "expertise2": "Aesthetic Smile Design",
+    "expertise3": "Digital Dentistry",
+    "galleryTitle": "Discover Our Clinic",
+    "galleryAlt1": "Modern Clinic Environment",
+    "galleryAlt2": "Technological Equipment",
+    "galleryAlt3": "Waiting Area",
+    "galleryAlt4": "Treatment Room Detail",
+    "galleryAlt5": "Friendly Service",
+    "galleryAlt6": "Clinic Entrance",
+    "valuesTitle": "Why Engin Çetin Clinic?",
+    "value1Title": "Patient-Centric Approach",
+    "value1Desc": "Every patient is special to us. From treatment planning to the final result, we prioritize your needs, expectations, and comfort.",
+    "value2Title": "Latest Technology",
+    "value2Desc": "With digital X-rays, intraoral scanners, and laser-assisted treatments, we offer error-free diagnosis and painless treatment processes.",
+    "value3Title": "Transparent and Reliable",
+    "value3Desc": "We inform you in detail at every step of the treatment process and provide full transparency so you don't face surprise costs.",
+    "value4Title": "Sterilization and Hygiene",
+    "value4Desc": "We guarantee your health with sterilization protocols at international standards.",
+    "value5Title": "Accessibility",
+    "value5Desc": "We are with you in the heart of the city, with our easy-to-reach location and flexible appointment hours.",
+    "skillsTitle": "SKILLS & TREATMENT AREAS",
+    "languagesTitle": "LANGUAGES",
+    "educationTitle": "CV & EDUCATION",
+    "experienceTitleCV": "WORK EXPERIENCE",
+    "skill1": "Treatment Planning",
+    "skill2": "Implant Surgery",
+    "skill3": "Prosthetic Treatments",
+    "skill4": "Root Canal and Filling Applications",
+    "skill5": "Teeth Whitening",
+    "langEn": "English",
+    "education1": "Süleyman Demirel University Faculty of Dentistry, Isparta – Graduation: 2008",
+    "job1": "Dental Lieutenant / TSK Tekirdağ",
+    "job1Date": "(April 2008 - April 2009)",
+    "job2": "Dentist / Serik Dental Treatment and Prosthesis Center - Antalya",
+    "job2Date": "(September 2009 - November 2018)",
+    "job3": "Dentist / Antalya Provincial Health Directorate - Antalya",
+    "job3Date": "(May 2017 - April 2018)",
+    "job4": "Dentist / Antalya Oral and Dental Health Hospital - Antalya",
+    "job4Date": "(May 2018 - June 2022)",
+    "job5": "Dentist / Private Dentonal Oral and Dental Health Polyclinic - Antalya",
+    "job5Date": "(June 2022 - May 2025)",
+    "job6": "Dentist / Engin Çetin Oral and Dental Health Office - Antalya",
+    "job6Date": "(June 2025 - Continuing)",
+    "reviewMelisa": "I definitely recommend Engin teacher and his team. We came from Switzerland and our first stop was his clinic, we had tooth cleaning, his hand is very light and his communication is very heart-relieving. He is also a very informative dentist. He informed us for almost 1 hour before the treatment about the state of our teeth and we liked this very much. 🫶🏻🦷 we are planning other treatments with him because both he and his team are very professional and trustworthy. I definitely recommend this clinic...",
+    "reviewSalih": "Engin Bey is very successful as a doctor. Only he found the cause of my pain due to my 3-year-old molar and did root canal treatment. There was no dentist I didn't go to in Antalya, none of them could find it. I recommend everyone to come to Engin Bey.",
+    "reviewVelican": "Pristine, sincere and professional environment. Dentist Engin Teacher is very concerned and his hand is very light. He does every procedure by explaining the details. I was very satisfied. I also thank him for helping me overcome my fear of dentists 🙏",
+    "allReviews": "See All Reviews",
+    "experienceTitle": "Your Clinic Experience",
+    "exp1": "Comfortable Waiting Area",
+    "exp2": "Personalized Treatment",
+    "exp3": "Friendly Team"
+  },
+  "faq": {
+    "label": "Frequently Asked Questions",
+    "q1": "Does implant hurt?",
+    "a1": "No. Since implant operation is performed under local anesthesia, you do not feel pain. There may be mild discomfort after the procedure, but it can usually be controlled with simple painkillers.",
+    "q2": "Does zirconium coating look natural?",
+    "a2": "Yes. Thanks to its light transmittance, zirconium perfectly mimics natural tooth enamel and offers a very aesthetic, natural appearance.",
+    "q3": "Does brace treatment take a long time?",
+    "a3": "Although treatment time varies per person, it is possible to get faster results with modern orthodontic methods. The process is determined by your physician.",
+    "q4": "Does teeth whitening harm my teeth?",
+    "a4": "No. Under professional control, teeth whitening performed with correct techniques is a safe application that does not harm tooth enamel.",
+    "q5": "Is 20-year tooth extraction a difficult procedure?",
+    "a5": "Thanks to modern anesthesia techniques, 20-year tooth extraction is a painless procedure. When performed by our expert physicians, the process goes quite comfortably.",
+    "q6": "How long does aesthetic filling (bonding) last?",
+    "a6": "With good oral care, aesthetic composite fillings maintain their durability for years. It is resistant to staining and difficult to distinguish from natural teeth."
+  },
+  "notfound": {
+    "subtitle": "Oops, This Page Seems to be Lost",
+    "message": "Don't worry, we are here for your dental health. You can find what you're looking for below or return to the main page.",
+    "homeButton": "Return to Main Page"
+  },
+  "scroll": {
+    "title": "Go Up",
+    "alt": "Up Arrow"
+  },
+  "whatsapp": {
+    "message": "Hi, I can work out the most suitable treatment process for you in 1 minute.\nWhat age?",
+    "aria": "Contact via WhatsApp"
+  },
+  "serviceDetail": {
+    "notFound": "Service Not Found",
+    "notFoundMsg": "We couldn't find the service you were looking for. Please return to our services page.",
+    "allServices": "All Services",
+    "treatmentInfo": "Detailed Information About Treatment",
+    "benefits": "Main Benefits of the Treatment",
+    "benefitsDesc": "Detailed Description of Benefits",
+    "back": "Go Back"
+  },
+  "testimonials": {
+    "title": "What Our Patients Say",
+    "subtitle": "Real experiences from our satisfied patients",
+    "googleReviews": "Reviews"
+  },
+  "beforeAfter": {
+    "title": "Our Results",
+    "subtitle": "Transform Your Smile",
+    "feature1": "Professional Results",
+    "feature1Desc": "Expert craftsmanship in every process",
+    "feature2": "Natural Appearance",
+    "feature2Desc": "Results compatible with your features",
+    "feature3": "Permanent Transformation",
+    "feature3Desc": "Beautiful smiles for years"
+  },
+  "floatingContact": {
+    "open": "Contact Us",
+    "close": "Close",
+    "whatsapp": "WhatsApp",
+    "phone": "Reach Out",
+    "map": "Directions",
+    "contact": "Contact"
+  },
+  "services_detail": {
+    "disCekimi": {
+      "title": "Tooth Extraction",
+      "description": "With painless and safe methods, we perform extraction of teeth that cannot be saved.",
+      "detay": "Tooth extraction is the process of removing teeth from the mouth that have become unsavable due to decay, trauma, or gum disease. In our clinic, using modern anesthesia techniques and delicate surgical methods, we perform this process for you in the most painless and comfortable way possible. We give you special advice to speed up the healing process after extraction and prevent possible complications.",
+      "benefitsDescription": "Tooth extraction not only relieves pain but also protects your general oral health by preventing the spread of infection. It plays an important role especially before orthodontic treatment to make room or in the preparation stage for prosthesis applications. Thanks to modern techniques, the healing process after the procedure is very fast and comfortable."
+    },
+    "disDolgusu": {
+      "title": "Dental Filling",
+      "description": "We restore tooth function by treating decays with aesthetic and durable composite fillings.",
+      "detay": "Dental filling is the cleaning of decayed tooth tissue and filling the resulting gap with biocompatible materials suitable for the natural structure and color of the tooth. Thanks to aesthetic composite fillings, the treated tooth maintains its natural appearance and continues to perform its chewing function completely. Decays detected early are treated with filling, preventing greater damage to the tooth and the need for more complex procedures like root canal treatment.",
+      "benefitsDescription": "Dental filling prevents tooth loss by ensuring decays are treated at an early stage. Aesthetic fillings restore the function of your tooth without spoiling its natural appearance. In this way, you both have a healthy chewing ability and the aesthetic integrity of your smile is preserved. With regular checks, the life of your fillings can be extended."
+    },
+    "disBeyazlatma": {
+      "title": "Teeth Whitening",
+      "description": "With office-type and home-type whitening options, we give your smile a whiter and brighter appearance.",
+      "detay": "Teeth whitening (bleaching) is a procedure that provides teeth with a whiter and more aesthetic appearance by removing staining that has settled into the porous structure on the surface of the teeth. In our clinic, you can get fast results with office-type whitening performed under dental control or do whitening safely at home with custom-prepared plates. This procedure brightens your smile, helping you be more positive and self-confident in your social life.",
+      "benefitsDescription": "Teeth whitening is an effective method that instantly transforms your smile and increases your self-confidence. It provides a brighter and younger appearance by removing staining caused by factors such as coffee, tea, smoking. Our professional applications offer safe and permanent results without harming your dental health."
+    },
+    "implantTedavisi": {
+      "title": "Implant Treatment",
+      "description": "We offer permanent and aesthetic solutions with titanium screws placed in the jawbone in place of missing teeth.",
+      "detay": "Implant treatment is artificial tooth roots made of titanium placed in the jawbone in place of missing teeth. Thanks to the porcelain crowns placed on these screws, a result no different from natural teeth is obtained both aesthetically and functionally. Implants are applied without harming adjacent teeth, prevent melting of the jawbone, and offer you a permanent solution that will last a lifetime.",
+      "benefitsDescription": "Implants are the most modern and permanent solution in replacing missing teeth. They completely restore your chewing function by offering a natural tooth feel and appearance. Also, they help protect your facial structure by preventing melting of the jawbone and provide trouble-free use for many years."
+    },
+    "kanalTedavi": {
+      "title": "Root Canal Treatment Application",
+      "description": "It is a treatment that saves the tooth and ends pain by cleaning infected tooth pulp.",
+      "detay": "Root canal treatment is a treatment applied when the nerve and vascular tissue called pulp at the center of the tooth becomes infected. In this process, infected pulp tissue is removed, canals are disinfected and filled with biocompatible materials. Thus, the tooth is ensured to remain in the mouth without needing extraction and the spread of infection to the bone is prevented. The treated tooth continues to function with the filling or crown made on it.",
+      "benefitsDescription": "Root canal treatment is the most effective way to save an infected tooth. It allows you to keep your natural tooth in your mouth by preventing extraction. In this way, your chewing function is protected and shifting of adjacent teeth is prevented. After treatment, pain and infection are completely eliminated, your tooth can be used healthily for many years."
+    },
+    "protezUygulamasi": {
+      "title": "Prosthesis Applications",
+      "description": "We offer fixed or mobile prosthesis options that restore aesthetics and function in multiple tooth losses.",
+      "detay": "Prosthesis is artificial materials placed in place of lost teeth and surrounding tissues. Fixed (crown-bridge) or mobile (removable) prostheses can be planned according to the number and location of tooth deficiency. Modern prostheses offer aesthetics and function together, helping patients regain their chewing and speaking abilities, while also helping them have a younger and healthier facial appearance.",
+      "benefitsDescription": "Prosthesis applications eliminate aesthetic and functional problems caused by missing teeth. They increase your quality of life by regaining your chewing and speaking ability. Also, they provide a younger and more dynamic appearance by preventing collapses on your face. A comfortable and natural usage experience is offered with personalized designed prostheses."
+    },
+    "cocukDisTedavisi": {
+      "title": "Children's Dental Treatment",
+      "description": "With our pedodontics specialists, we protect children's dental health and provide an experience without dentist fear.",
+      "detay": "Pedodontics (Children's Dentistry) is a specialty aimed at protecting the health of milk and permanent teeth of children from infancy to adolescence. In our clinic, treatments are carried out in an environment full of games and fun, with a special approach so that children do not experience dentist fear. Decay of teeth is prevented and healthy oral hygiene habits are instilled with protective treatments such as flour application, fissure sealants.",
+      "benefitsDescription": "Children's dental treatment prevents future dental problems by protecting children's oral and dental health. Correct oral hygiene habits acquired at an early age lay the foundation for a healthy smile that will last a lifetime. The child-friendly environment in our clinic makes our little patients' dentist experience pleasant."
+    },
+    "disTeli": {
+      "title": "Braces Application",
+      "description": "We provide both an aesthetic smile and a healthy jaw structure by correcting crooked teeth.",
+      "detay": "Orthodontic treatment (braces) aims to provide both an aesthetic smile and a healthy chewing function by correcting crooked teeth and incompatible jaw relationships. There are many different treatment options such as metal brackets, clear aligners or porcelain brackets. Correctly aligned teeth not only aesthetically but also reduce the risk of gum diseases and decay because they can be cleaned more easily.",
+      "benefitsDescription": "Braces application not only provides an aesthetic smile but also improves chewing function by ensuring correct alignment of teeth and prevents jaw joint problems. Smooth teeth reduce the risk of decay and gum disease as they can be cleaned more easily. The healthy and aesthetic smile obtained at the end of the treatment increases your self-confidence."
+    }
+  }
+}

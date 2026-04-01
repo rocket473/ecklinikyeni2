@@ -1,0 +1,124 @@
+/* ============================================================
+   BANNER / HERO (Anasayfa)
+   ============================================================ */
+
+.banner-container {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+}
+
+.banner-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* Video */
+.banner-image {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100vw;
+  height: 56.25vw; /* 16:9 ratio */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 16:9 ratio */
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  border: none;
+}
+
+/* Cinematic overlay — alttan koyu geçiş */
+.banner-wrapper::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom,
+      rgba(0,0,0,0.28) 0%,
+      rgba(0,0,0,0.15) 50%,
+      rgba(0,0,0,0.55) 100%),
+    radial-gradient(ellipse at center, transparent 30%, rgba(0,0,0,0.35) 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Text block */
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #ffffff;
+  z-index: 2;
+  width: 92%;
+  max-width: 1000px;
+}
+
+.banner-text h1 {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 900;
+  font-size: clamp(2.8rem, 9vw, 5.5rem);
+  line-height: 1.06;
+  margin-bottom: 20px;
+  letter-spacing: -0.04em;
+  text-shadow: 0 8px 40px rgba(0,0,0,0.55);
+  color: #ffffff;
+}
+
+.banner-text p {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 400;
+  font-size: clamp(1.1rem, 2.8vw, 1.5rem);
+  line-height: 1.6;
+  opacity: 0.92;
+  text-shadow: 0 4px 16px rgba(0,0,0,0.45);
+  margin: 0 auto 44px;
+  max-width: 680px;
+}
+
+/* CTA Button */
+.banner-button { text-decoration: none; color: inherit; display: block; }
+
+.butonmoredetails {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 40px;
+  background: var(--primary-color);
+  border: 1px solid var(--primary-glow-lg, rgba(7,180,180,0.40));
+  border-radius: 18px;
+  color: #fff !important;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.4,0,0.2,1);
+  box-shadow: 0 8px 32px var(--primary-glow-md, rgba(7,180,180,0.25));
+  letter-spacing: 0.01em;
+}
+
+.butonmoredetails:hover {
+  background: var(--primary-dk, #0e7490);
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px var(--primary-glow-lg, rgba(7,180,180,0.45));
+  border-color: var(--primary-dk, #0e7490);
+}
+
+.butonmoredetails img {
+  height: 22px;
+  transition: transform 0.4s ease;
+  filter: brightness(0) invert(1);
+}
+
+.butonmoredetails:hover img { transform: translateX(8px); }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .banner-text h1 { font-size: clamp(2rem, 10vw, 3rem); }
+  .banner-text p  { font-size: 1rem; margin-bottom: 32px; }
+  .butonmoredetails { padding: 14px 30px; font-size: 0.95rem; }
+}

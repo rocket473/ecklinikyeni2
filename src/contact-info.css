@@ -1,0 +1,62 @@
+.contact-info {
+  display: none;
+  padding: 1rem;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+.mobile-menu.active .contact-info {
+  display: block;
+}
+
+.info-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+}
+
+.info-item:last-child {
+  margin-bottom: 0;
+}
+
+.info-item .icon {
+  font-size: 1.2rem;
+  margin-right: 1rem;
+  min-width: 24px;
+}
+
+.info-title {
+  margin: 0 0 0.3rem 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+.info-item a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.info-item a:hover {
+  text-decoration: underline;
+}
+
+.schedule {
+  font-size: 0.9rem;
+}
+
+.schedule-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.2rem;
+}
+
+.schedule-day {
+  color: #666;
+}
+
+.schedule-hours {
+  color: #333;
+  font-weight: 500;
+}

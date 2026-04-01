@@ -1,0 +1,247 @@
+{
+  "nav": {
+    "home": "Anasayfa",
+    "about": "Hakkımızda",
+    "services": "Hizmetler",
+    "contact": "İletişim",
+    "phone": "Telefon"
+  },
+  "home": {
+    "bannerTitle": "Diş sağlığınızı ciddiye alın",
+    "bannerSubtitle": "Her türlü diş ihtiyacınıza yönelik geniş yelpazede hizmetler sunuyoruz.",
+    "moreInfo": "Daha fazla bilgi edinin"
+  },
+  "services": {
+    "title": "Hizmetlerimiz",
+    "subtitle": "Profesyonel diş bakımı ve tedavi hizmetlerimizle yanınızdayız.",
+    "scrollDown": "Aşağıya kaydırın",
+    "whyChooseTitle": "Neden Bizi Tercih Etmelisiniz?",
+    "whyChooseDesc": "Sağlıklı bir gülüşe giden yolda, modern teknoloji ve uzman bakış açısını bir araya getiriyoruz.",
+    "feature1Title": "Hasta Odaklı Yaklaşım",
+    "feature1Desc": "Her hastamızın beklenti ve ihtiyaçlarını dinleyerek, kişiye özel tedavi planları oluşturuyoruz. Sizin rahatınız ve memnuniyetiniz bizim için esastır.",
+    "feature2Title": "İleri Teknoloji",
+    "feature2Desc": "Teşhis ve tedavi süreçlerimizde doğruluğu ve konforu artırmak için en güncel dijital görüntüleme sistemlerini ve modern dental ekipmanları kullanıyoruz.",
+    "feature3Title": "Hijyen ve Güvenlik",
+    "feature3Desc": "Kliniğimizde uluslararası standartlarda sterilizasyon protokolleri uygulanır. Sizin ve sevdiklerinizin sağlığı için güvenli bir ortam sağlıyoruz.",
+    "allServices": "Kapsamlı Tedavilerimiz",
+    "benefits": "Faydaları",
+    "detail": "Detaylı Bilgi",
+    "interactiveTitle": "Dinamik Tedavi Rehberi",
+    "interactiveSubtitle": "Keşfetmeye Başlayın",
+    "interactiveDesc": "Ağız sağlığınızla ilgili şikayetinizi temsil eden bölgeye tıklayarak size en uygun tedaviyi hemen görün.",
+    "mapInstruction": "Detayları görmek için model üzerindeki alanları seçin."
+  },
+  "contact": {
+    "email": "E-posta",
+    "emailAddress": "info@ecklinik.com",
+    "title": "Bize Ulaşın",
+    "subtitle": "Aşağıdaki bilgilerle bize ulaşın",
+    "addressTitle": "Adres",
+    "phone": "Telefon",
+    "monFri": "Pazartesi - Cuma",
+    "monSat": "Pazartesi - Cumartesi",
+    "hoursWeekday": "09:00 - 18:00",
+    "hoursMonSat": "10:00 - 18:00",
+    "saturday": "Cumartesi",
+    "hoursSaturday": "09:00 - 15:00",
+    "sunday": "Pazar",
+    "closed": "Kapalı",
+    "openNow": "Bize Ulaşın",
+    "closedNow": "Şimdi Kapalıyız",
+    "closedSunday": "Kliniğimiz Kapalı",
+    "hoursClosedSunday": "Pazarları kapalıyız",
+    "mapTitle": "Klinik Konumu"
+  },
+  "geri": "Geri",
+  "ileri": "İleri",
+  "footer": {
+    "contact": "İletişim",
+    "address": "Şirinyalı Mah. 1492.sokak No:2",
+    "city": "Muratpaşa / Antalya",
+    "workingHours": "Çalışma Saatleri",
+    "monFri": "Pzt - Cuma: 09:00 - 18:00",
+    "saturday": "Cmt: 10:00 - 15:00",
+    "sunday": "Pazar: Kapalı",
+    "services": "Hizmetlerimiz",
+    "implant": "İmplant",
+    "zirkonyum": "Zirkonyum",
+    "ortodonti": "Ortodonti",
+    "beyazlatma": "Beyazlatma",
+    "disCekimi": "Diş Çekimi",
+    "dolgu": "Dolgu",
+    "socialMedia": "Sosyal Medya",
+    "companyName": "Engin Çetin Kliniği",
+    "rights": "© 2025 Engin Çetin Klinik • Tüm hakları saklıdır",
+    "developers": "Geliştiriciler"
+  },
+  "about": {
+    "bannerTitle": "Gülüşünüz, İmzamızdır",
+    "bannerSubtitle": "Antalya'nın kalbinde, dünya standartlarında diş sağlığı hizmeti. Engin Çetin Klinik olarak, estetik ve fonksiyonu birleştirerek size en doğal gülüşü kazandırıyoruz.",
+    "founderTitle": "Kurucumuz: Dt. Engin Çetin",
+    "founderQuote": "\"Sağlıklı bir gülüş, sadece estetik değil, aynı zamanda özgüvenin ve yaşam kalitesinin bir yansımasıdır. Amacımız, her hastamızın kliniğimizden mutlu ve sağlıklı ayrılmasıdır.\"",
+    "founderDesc": "İstanbul Üniversitesi Diş Hekimliği Fakültesi'nden mezun olan Dt. Engin Çetin, estetik diş hekimliği ve implantoloji alanında 15 yılı aşkın deneyime sahiptir. Yurt içi ve yurt dışında birçok ileri düzey eğitime katılmış, güncel teknolojileri yakından takip ederek hastalarına en iyi tedaviyi sunmayı ilke edinmiştir. Hasta memnuniyetini her zaman ön planda tutan yaklaşımıyla, Engin Çetin Klinik'te kişiye özel tedavi çözümleri sunmaktadır.",
+    "expertiseTitle": "Uzmanlık Alanlarımız",
+    "expertise1": "İleri İmplant Cerrahisi",
+    "expertise2": "Estetik Gülüş Tasarımı",
+    "expertise3": "Dijital Diş Hekimliği",
+    "galleryTitle": "Kliniğimizi Keşfedin",
+    "galleryAlt1": "Modern Klinik Ortamı",
+    "galleryAlt2": "Teknolojik Ekipmanlar",
+    "galleryAlt3": "Bekleme Alanı",
+    "galleryAlt4": "Tedavi Odası Detay",
+    "galleryAlt5": "Güleryüzlü Hizmet",
+    "galleryAlt6": "Klinik Girişi",
+    "valuesTitle": "Neden Engin Çetin Klinik?",
+    "value1Title": "Hasta Odaklı Yaklaşım",
+    "value1Desc": "Her hastamız bizim için özeldir. Tedavi planlamasından sonuç aşamasına kadar sizin ihtiyaçlarınızı, beklentilerinizi ve konforunuzu ön planda tutuyoruz.",
+    "value2Title": "En Son Teknoloji",
+    "value2Desc": "Dijital röntgenler, ağız içi tarayıcılar ve lazer destekli tedavilerle, hatasız teşhis ve ağrısız tedavi süreçleri sunuyoruz.",
+    "value3Title": "Şeffaf ve Güvenilir",
+    "value3Desc": "Tedavi sürecinin her adımında sizi detaylıca bilgilendiriyor, sürpriz maliyetlerle karşılaşmamanız için tam şeffaflık sağlıyoruz.",
+    "value4Title": "Sterilizasyon ve Hijyen",
+    "value4Desc": "Uluslararası standartlarda sterilizasyon protokolleri ile sağlığınızı güvence altına alıyoruz.",
+    "value5Title": "Erişilebilirlik",
+    "value5Desc": "Şehrin merkezinde, kolay ulaşılabilir konumumuz ve esnek randevu saatlerimizle yanınızdayız.",
+    "skillsTitle": "BECERİLER & TEDAVİ ALANLARI",
+    "languagesTitle": "DİLLER",
+    "educationTitle": "ÖZGEÇMİŞ & EĞİTİM",
+    "experienceTitleCV": "İŞ DENEYİMİ",
+    "skill1": "Tedavi Planlaması",
+    "skill2": "İmplant Cerrahisi",
+    "skill3": "Protetik Tedaviler",
+    "skill4": "Kanal Tedavisi ve Dolgu Uygulamaları",
+    "skill5": "Diş Beyazlatma",
+    "langEn": "İngilizce",
+    "education1": "Süleyman Demirel Üniversitesi Diş Hekimliği Fakültesi, Isparta – Mezuniyet: 2008",
+    "job1": "Diş Tabip Teğmen / TSK Tekirdağ",
+    "job1Date": "(Nisan 2008 - Nisan 2009)",
+    "job2": "Diş Hekimi / Serik Diş Tedavisi ve Protez Merkezi - Antalya",
+    "job2Date": "(Eylül 2009 - Kasım 2018)",
+    "job3": "Diş Hekimi / Antalya İl Sağlık Müdürlüğü - Antalya",
+    "job3Date": "(Mayıs 2017 - Nisan 2018)",
+    "job4": "Diş Hekimi / Antalya Ağız ve Diş Sağlığı Hastanesi - Antalya",
+    "job4Date": "(Mayıs 2018 - Haziran 2022)",
+    "job5": "Diş Hekimi / Özel Dentonal Ağız ve Diş Sağlığı Polikliniği - Antalya",
+    "job5Date": "(Haziran 2022 - Mayıs 2025)",
+    "job6": "Diş Hekimi / Engin Çetin Ağız ve Diş Sağlığı Muayenehanesi - Antalya",
+    "job6Date": "(Haziran 2025 - Devam Ediyor)",
+    "reviewMelisa": "Engin hoca ve ekibini kesinlikle tavsiye ederim. İsviçre’den geldik ve ilk durağımız kliniği oldu, diş taşı temizliği yaptık eli çok hafif ve iletişimi de çok iç rahatlatıcı. Çok bilgilendirici bir diş hekimi ayrıca. Tedaviden önce bizi neredeyse 1 saat bilgilendirdi dişlerimizin durumu hakkında ve bu çok hoşumuza gitti. 🫶🏻🦷 kendisiyle başka tedaviler de planlanlıyoruz çünkü hem kendisi hem de ekibi çok profesyonel ve güven vericiler. Bu kliniği kesinlikle tavsiye ederim...",
+    "reviewSalih": "Engin Bey doktor olarak çok başarılı. Benim 3 yılık azı dişimden dolayı olan ağrımın sebebini sadece kendisi buldu ve kanal tedavisi yaptı. Antalyada gitmediğim diş doktoru kalmamıştı hiçbiri bulamadı. Engin Beye herkesin gelmesini tavsiye ederim.",
+    "reviewVelican": "Tertemiz, samimi ve profesyonel bir ortam. Diş hekimi Engin Hoca çok ilgili ve eli çok hafif. Her işlemi detaylarıyla açıklayarak yapıyor. Çok memnun kaldım. Dişçi korkumu yenmemi sağladığı içinde ayrıca teşekkür ederim 🙏",
+    "allReviews": "Tüm Yorumları Gör",
+    "experienceTitle": "Klinik Deneyiminiz",
+    "exp1": "Konforlu Bekleme Alanı",
+    "exp2": "Kişiye Özel Tedavi",
+    "exp3": "Güleryüzlü Ekip"
+  },
+  "faq": {
+    "label": "Sıkça Sorulan Sorular",
+    "q1": "İmplant acıtır mı?",
+    "a1": "Hayır. İmplant operasyonu lokal anestezi altında yapıldığı için ağrı hissetmezsiniz. İşlem sonrası hafif bir rahatsızlık olabilir, ancak bu genellikle basit ağrı kesicilerle kontrol altına alınabilir.",
+    "q2": "Zirkonyum kaplama doğal durur mu?",
+    "a2": "Evet. Zirkonyum, ışık geçirgenliği sayesinde doğal diş minesini mükemmel bir şekilde taklit eder ve oldukça estetik, doğal bir görünüm sunar.",
+    "q3": "Diş teli tedavisi çok uzun sürer mi?",
+    "a3": "Tedavi süresi kişiye göre değişse de, modern ortodontik yöntemlerle eskisinden daha hızlı sonuçlar almak mümkündür. Süreç hekiminiz tarafından belirlenir.",
+    "q4": "Diş beyazlatma dişlerime zarar verir mi?",
+    "a4": "Hayır. Profesyonel kontrol altında, doğru tekniklerle yapılan diş beyazlatma işlemi diş minesine zarar vermeyen güvenli bir uygulamadır.",
+    "q5": "20'lik diş çekimi zor bir işlem midir?",
+    "a5": "Modern anestezi teknikleri sayesinde 20'lik diş çekimi ağrısız bir işlemdir. Uzman hekimlerimiz tarafından yapıldığında süreç oldukça konforlu geçer.",
+    "q6": "Estetik dolgu (bonding) ne kadar dayanır?",
+    "a6": "İyi bir ağız bakımı ile estetik kompozit dolgular yıllarca dayanıklılığını korur. Renklenmeye karşı dirençlidir ve doğal dişten ayırt edilmesi zordur."
+  },
+  "notfound": {
+    "subtitle": "Oops, Bu Sayfa Kaybolmuş Görünüyor",
+    "message": "Endişelenmeyin, diş sağlığınız için buradayız. Aradığınız şeyi aşağıdan bulabilir veya ana sayfaya dönebilirsiniz.",
+    "homeButton": "Ana Sayfaya Dön"
+  },
+  "scroll": {
+    "title": "Yukarı Çık",
+    "alt": "Yukarı Ok"
+  },
+  "whatsapp": {
+    "message": "Selam, sana en uygun tedavi sürecini 1 dakikada çıkarabilirim.\nKaç yaş?",
+    "aria": "WhatsApp üzerinden iletişime geçin"
+  },
+  "serviceDetail": {
+    "notFound": "Hizmet Bulunamadı",
+    "notFoundMsg": "Aradığınız hizmeti bulamadık. Lütfen hizmetler sayfamıza geri dönün.",
+    "allServices": "Tüm Hizmetler",
+    "treatmentInfo": "Tedavi Hakkında Detaylı Bilgi",
+    "benefits": "Tedavinin Başlıca Faydaları",
+    "benefitsDesc": "Faydaların Detaylı Açıklaması",
+    "back": "Geri Dön"
+  },
+  "testimonials": {
+    "title": "Hastalarımız Ne Diyor",
+    "subtitle": "Memnun hastalarımızdan gerçek deneyimler",
+    "googleReviews": "Yorumları"
+  },
+  "beforeAfter": {
+    "title": "Sonuçlarımız",
+    "subtitle": "Gülüşünüzü Dönüştürün",
+    "feature1": "Profesyonel Sonuçlar",
+    "feature1Desc": "Her işlemde uzman el emeği",
+    "feature2": "Doğal Görünüş",
+    "feature2Desc": "Sizin özelliklerinizle uyumlu sonuçlar",
+    "feature3": "Kalıcı Dönüşüm",
+    "feature3Desc": "Yıllar boyunca güzel gülüşler"
+  },
+  "floatingContact": {
+    "open": "Bize Ulaşın",
+    "close": "Kapat",
+    "whatsapp": "WhatsApp",
+    "phone": "Ulaşın",
+    "map": "Yol Tarifi",
+    "contact": "İletişim"
+  },
+  "services_detail": {
+    "disCekimi": {
+      "title": "Diş Çekimi",
+      "description": "Ağrısız ve güvenli yöntemlerle, kurtarılamayacak durumdaki dişlerin çekimini gerçekleştiriyoruz.",
+      "detay": "Diş çekimi, çürük, travma veya diş eti hastalığı nedeniyle kurtarılamayacak duruma gelmiş dişlerin ağızdan uzaklaştırılması işlemidir. Kliniğimizde, modern anestezi teknikleri ve hassas cerrahi yöntemler kullanarak bu süreci sizin için mümkün olan en ağrısız ve konforlu şekilde gerçekleştiriyoruz. Çekim sonrası iyileşme sürecini hızlandırmak ve olası komplikasyonları önlemek için size özel tavsiyelerde bulunuyoruz.",
+      "benefitsDescription": "Diş çekimi, sadece ağrıyı dindirmekle kalmaz, aynı zamanda enfeksiyonun yayılmasını önleyerek genel ağız sağlığınızı korur. Özellikle ortodontik tedavi öncesi yer açma veya protez uygulamaları için hazırlık aşamasında önemli bir rol oynar. Modern teknikler sayesinde, işlem sonrası iyileşme süreci oldukça hızlı ve konforludur."
+    },
+    "disDolgusu": {
+      "title": "Diş Dolgusu",
+      "description": "Çürükleri estetik ve dayanıklı kompozit dolgularla tedavi ederek dişin fonksiyonunu geri kazandırıyoruz.",
+      "detay": "Diş dolgusu, çürümüş diş dokusunun temizlenip, oluşan boşluğun dişin doğal yapısına ve rengine uygun, biyouyumlu materyallerle doldurulmasıdır. Estetik kompozit dolgular sayesinde tedavi edilen diş, doğal görünümünü korur ve çiğneme fonksiyonunu eksiksiz bir şekilde yerine getirmeye devam eder. Erken teşhis edilen çürükler, dolgu ile tedavi edilerek dişin daha büyük hasar görmesi ve kanal tedavisi gibi daha karmaşık işlemlere gerek kalması önlenir.",
+      "benefitsDescription": "Diş dolgusu, çürüklerin erken evrede tedavi edilmesini sağlayarak diş kaybını önler. Estetik dolgular, dişinizin doğal görünümünü bozmadan fonksiyonunu geri kazandırır. Bu sayede hem sağlıklı bir çiğneme yeteneğine sahip olursunuz hem de gülüşünüzdeki estetik bütünlük korunur. Düzenli kontrollerle dolgularınızın ömrü uzatılabilir."
+    },
+    "disBeyazlatma": {
+      "title": "Diş Beyazlatma",
+      "description": "Ofis tipi ve ev tipi beyazlatma seçenekleriyle gülüşünüze daha beyaz ve parlak bir görünüm kazandırıyoruz.",
+      "detay": "Diş beyazlatma (bleaching), dişlerin yüzeyindeki gözenekli yapıya sinmiş renklenmeleri gidererek dişlerin daha beyaz ve estetik bir görünüme kavuşmasını sağlayan bir işlemdir. Kliniğimizde, diş hekimi kontrolünde gerçekleştirilen ofis tipi beyazlatma ile hızlı sonuçlar alabilir veya size özel hazırlanan plaklarla evde güvenli bir şekilde beyazlatma yapabilirsiniz. Bu işlem, gülüşünüzü aydınlatarak sosyal yaşamınızda daha pozitif ve özgüvenli olmanıza yardımcı olur.",
+      "benefitsDescription": "Diş beyazlatma, gülüşünüzü anında dönüştüren ve özgüveninizi artıran etkili bir yöntemdir. Kahve, çay, sigara gibi etkenlerle oluşan renklenmeleri gidererek daha parlak ve genç bir görünüm sağlar. Profesyonel uygulamalarımız, diş sağlığınıza zarar vermeden güvenli ve kalıcı sonuçlar sunar."
+    },
+    "implantTedavisi": {
+      "title": "İmplant Tedavisi",
+      "description": "Eksik dişlerin yerine, çene kemiğine yerleştirilen titanyum vidalar ile kalıcı ve estetik çözümler sunuyoruz.",
+      "detay": "İmplant tedavisi, eksik dişlerin yerine çene kemiğine yerleştirilen, titanyumdan yapılmış yapay diş kökleridir. Bu vidaların üzerine yerleştirilen porselen kuronlar sayesinde hem estetik hem de fonksiyonel olarak doğal dişten farksız bir sonuç elde edilir. İmplantlar, komşu dişlere zarar vermeden uygulanır, çene kemiğinin erimesini önler ve size ömür boyu sürecek kalıcı bir çözüm sunar.",
+      "benefitsDescription": "İmplantlar, eksik dişlerin yerine konulmasında en modern ve kalıcı çözümdür. Doğal diş hissi ve görünümü sunarak çiğneme fonksiyonunuzu tamamen geri kazandırır. Ayrıca, çene kemiği erimesini önleyerek yüz yapınızın korunmasına yardımcı olur ve uzun yıllar sorunsuz bir kullanım sağlar."
+    },
+    "kanalTedavi": {
+      "title": "Kanal Tedavi Uygulaması",
+      "description": "Enfekte olmuş diş pulpasını temizleyerek dişi kurtaran ve ağrıyı sonlandıran bir tedavidir.",
+      "detay": "Kanal tedavisi, dişin merkezindeki pulpa adı verilen sinir ve damar dokusunun enfekte olması durumunda uygulanan bir tedavidir. Bu işlemde, enfekte pulpa dokusu çıkarılır, kanallar dezenfekte edilir ve biyouyumlu materyallerle doldurulur. Böylece dişin çekilmesine gerek kalmadan ağızda kalması sağlanır ve enfeksiyonun kemiğe yayılması önlenir. Tedavi edilen diş, üzerine yapılan dolgu veya kuron ile fonksiyon görmeye devam eder.",
+      "benefitsDescription": "Kanal tedavisi, enfekte olmuş bir dişi kurtarmanın en etkili yoludur. Dişin çekilmesini önleyerek doğal dişinizi ağzınızda tutmanızı sağlar. Bu sayede çiğneme fonksiyonunuz korunur ve komşu dişlerin kayması engellenir. Tedavi sonrası ağrı ve enfeksiyon tamamen ortadan kalkar, dişiniz uzun yıllar sağlıklı bir şekilde kullanılabilir."
+    },
+    "protezUygulamasi": {
+      "title": "Protez Uygulamaları",
+      "description": "Çoklu diş kayıplarında estetik ve fonksiyonu geri kazandıran sabit veya hareketli protez seçenekleri sunuyoruz.",
+      "detay": "Protez, kaybedilen dişlerin ve çevre dokuların yerine konan yapay materyallerdir. Diş eksikliğinin sayısına ve konumuna göre sabit (kuron-köprü) veya hareketli (takıp çıkarılabilen) protezler planlanabilir. Modern protezler, estetik ve fonksiyonu bir arada sunarak hastaların çiğneme ve konuşma yeteneklerini geri kazanmasına, aynı zamanda daha genç ve sağlıklı bir yüz görünümüne sahip olmasına yardımcı olur.",
+      "benefitsDescription": "Protez uygulamaları, eksik dişlerin neden olduğu estetik ve fonksiyonel sorunları giderir. Çiğneme ve konuşma yeteneğinizi geri kazandırarak yaşam kalitenizi artırır. Ayrıca, yüzünüzdeki çöküntüleri önleyerek daha genç ve dinamik bir görünüm sağlar. Kişiye özel tasarlanan protezlerle konforlu ve doğal bir kullanım deneyimi sunulur."
+    },
+    "cocukDisTedavisi": {
+      "title": "Çocuk Diş Tedavisi",
+      "description": "Pedodonti uzmanlarımızla çocukların diş sağlığını koruyor, onlara diş hekimi korkusu olmadan bir deneyim yaşatıyoruz.",
+      "detay": "Pedodonti (Çocuk Diş Hekimliği), bebeklikten ergenliğe kadar çocukların süt ve daimi dişlerinin sağlığını korumayı amaçlayan bir uzmanlık dalıdır. Kliniğimizde, çocukların diş hekimi korkusu yaşamaması için özel bir yaklaşımla, oyun ve eğlence dolu bir ortamda tedaviler gerçekleştirilir. Flor uygulaması, fissür örtücüler gibi koruyucu tedavilerle dişlerin çürümesi önlenir ve sağlıklı ağız hijyeni alışkanlıkları kazandırılır.",
+      "benefitsDescription": "Çocuk diş tedavisi, çocukların ağız ve diş sağlığını koruyarak gelecekteki diş sorunlarının önüne geçer. Erken yaşta edinilen doğru ağız hijyeni alışkanlıkları, ömür boyu sürecek sağlıklı bir gülüşün temelini atar. Kliniğimizdeki çocuk dostu ortam, minik hastalarımızın diş hekimi deneyimini keyifli hale getirir."
+    },
+    "disTeli": {
+      "title": "Diş Teli Uygulaması",
+      "description": "Çapraşık dişleri düzelterek hem estetik bir gülüş hem de sağlıklı bir çene yapısı sağlıyoruz.",
+      "detay": "Ortodontik tedavi (diş teli), çapraşık dişleri ve uyumsuz çene ilişkilerini düzelterek hem estetik bir gülüş hem de sağlıklı bir çiğneme fonksiyonu kazandırmayı hedefler. Metal braketler, şeffaf plaklar veya porselen braketler gibi birçok farklı tedavi seçeneği bulunmaktadır. Düzgün sıralanmış dişler, sadece estetik olarak değil, aynı zamanda daha kolay temizlenebildiği için diş eti hastalıkları ve çürük riskini de azaltır.",
+      "benefitsDescription": "Diş teli uygulaması, sadece estetik bir gülüş kazandırmakla kalmaz, aynı zamanda dişlerin doğru hizalanmasını sağlayarak çiğneme fonksiyonunu iyileştirir ve çene eklemi problemlerini önler. Düzgün dişler, daha kolay temizlenebildiği için çürük ve diş eti hastalığı riskini azaltır. Tedavi sonunda elde edilen sağlıklı ve estetik gülüş, özgüveninizi artırır."
+    }
+  }
+}

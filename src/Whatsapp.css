@@ -1,0 +1,9 @@
+/* ============================================================
+   WHATSAPP WIDGET
+   ============================================================ */
+
+/* Eski basit float buton — App.js bunu anasayfa dışında render ediyor,
+   FloatingContact zaten WhatsApp seçeneği içeriyor, fazladan görünmesin */
+.whatsapp-float {
+  display: none !important;
+}

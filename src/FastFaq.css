@@ -1,0 +1,167 @@
+/* ============================================================
+   FAST FAQ — Chat İkonunun Üstünde, Sol Alt Köşe
+   ============================================================ */
+
+/* FloatingContact butonu: bottom:24px, left:28px, height:56px
+   FAQ onun hemen üstünde durur → bottom: ~100px left:28px */
+
+.fast-faq-container {
+  position: fixed;
+  bottom: 96px;          /* chat ikonunun (56px) + boşluk üstünde */
+  left: 28px;
+  z-index: 490;          /* FloatingContact (9999) altında ama görünür */
+  width: 300px;
+  max-width: calc(100vw - 40px);
+  font-family: 'Outfit', sans-serif;
+  cursor: pointer;
+
+  background: var(--global-card-bg);
+  border: 1px solid var(--global-border);
+  border-radius: 18px;
+  box-shadow: var(--shadow-xl, 0 40px 80px rgba(0,0,0,0.14));
+  overflow: hidden;
+  transition: box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.fast-faq-container:hover {
+  border-color: var(--primary-color);
+  box-shadow: 0 16px 48px var(--primary-glow-md, rgba(7,180,180,0.18));
+}
+
+/* ─── Header ─── */
+.fast-faq-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  background: var(--global-bg-alt);
+  border-bottom: 1px solid var(--global-border);
+}
+
+/* Soru işareti ikonu */
+.faq-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: #0dd6d6 !important; /* Dark mode rengi olan parlak turkuaz her iki modda da sabitlendi */
+  color: #fff !important;
+  font-size: 1rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 10px rgba(13, 214, 214, 0.3);
+}
+
+/* Metin alanı */
+.faq-text-content {
+  flex: 1;
+  min-width: 0;
+}
+
+/* "Sıkça Sorulan Sorular" etiketi */
+.faq-label {
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: var(--primary-color);
+  text-transform: uppercase;
+  letter-spacing: 0.10em;
+  margin: 0 0 2px;
+}
+
+/* Soru metni */
+.fast-faq-question {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--global-text);
+  line-height: 1.35;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Aç/Kapat Butonu */
+.faq-toggle-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  background: var(--global-bg);
+  border: 1px solid var(--global-border);
+  color: var(--global-text);
+  font-size: 1.1rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+  font-family: 'Outfit', sans-serif;
+}
+
+.faq-toggle-btn:hover,
+.faq-toggle-btn.open {
+  background: var(--primary-color);
+  color: #fff;
+  border-color: var(--primary-color);
+}
+
+/* ─── Cevap Alanı ─── */
+.fast-faq-answer {
+  overflow: hidden;
+}
+
+.fast-faq-answer > p {
+  font-size: 0.85rem;
+  color: var(--global-text-muted);
+  line-height: 1.65;
+  padding: 12px 14px 6px;
+  margin: 0;
+}
+
+/* ─── Navigasyon Butonları ─── */
+.faq-nav-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 14px 12px;
+  border-top: 1px solid var(--global-border);
+  background: var(--global-bg-alt);
+}
+
+.faq-nav-btn {
+  padding: 6px 13px;
+  border-radius: 9px;
+  background: var(--global-card-bg);
+  border: 1px solid var(--global-border);
+  color: var(--global-text);
+  font-size: 0.80rem;
+  font-weight: 700;
+  font-family: 'Outfit', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.faq-nav-btn:hover {
+  background: var(--primary-color);
+  color: #fff;
+  border-color: var(--primary-color);
+}
+
+.faq-counter {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--global-text-muted);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 480px) {
+  .fast-faq-container {
+    bottom: 92px;
+    left: 14px;
+    width: calc(100vw - 28px);
+    max-width: 300px;
+  }
+}

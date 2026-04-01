@@ -1,0 +1,152 @@
+/* ============================================================
+   FLOATING CONTACT WIDGET
+   ============================================================ */
+
+.floating-contact-wrapper {
+  position: fixed;
+  bottom: 24px;
+  left: 28px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-family: 'Outfit', sans-serif;
+}
+
+/* ─── Main Button ─── */
+.main-contact-btn {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #0dd6d6 !important; /* Her zaman dark mode rengi */
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 8px 24px var(--primary-glow-lg, rgba(7,180,180,0.38));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  overflow: visible;
+}
+
+.main-contact-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 36px rgba(13,214,214,0.40);
+}
+
+.main-contact-btn.is-open {
+  background: #0bafaf !important; /* Açıkken bir tık daha koyusu */
+  box-shadow: 0 6px 20px rgba(13,214,214,0.20);
+  color: #fff;
+}
+
+.btn-content {
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+/* Pulse dot */
+.chat-icon-wrapper { position: relative; }
+
+.pulse-dot {
+  position: absolute;
+  top: -2px; right: -2px;
+  width: 11px; height: 11px;
+  background: #ef4444;
+  border-radius: 50%;
+  border: 2px solid var(--global-bg);
+}
+
+.pulse-dot::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #ef4444;
+  border-radius: 50%;
+  animation: floatContactPulse 2s infinite;
+}
+
+@keyframes floatContactPulse {
+  0%   { transform: scale(1); opacity: 0.60; }
+  100% { transform: scale(2.4); opacity: 0; }
+}
+
+/* Button label tooltip */
+.main-btn-label {
+  position: absolute;
+  left: 68px;
+  background: var(--global-card-bg);
+  color: var(--global-text);
+  border: 1px solid var(--global-border);
+  padding: 7px 14px;
+  border-radius: 99px;
+  font-weight: 600;
+  font-size: 13px;
+  box-shadow: var(--shadow-sm);
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateX(-8px);
+  transition: all 0.25s ease;
+}
+
+.main-contact-btn:hover .main-btn-label {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ─── Options ─── */
+.contact-options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+  align-items: flex-start;
+}
+
+.contact-option-item {
+  display: flex;
+  align-items: center;
+  flex-direction: row-reverse;
+  text-decoration: none;
+  gap: 10px;
+  transition: transform 0.2s ease;
+}
+
+.contact-option-item:hover { transform: translateX(6px); }
+
+.option-label {
+  background: var(--global-card-bg);
+  color: var(--global-text);
+  border: 1px solid var(--global-border);
+  padding: 6px 13px;
+  border-radius: 99px;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: var(--shadow-xs);
+  white-space: nowrap;
+}
+
+.option-icon {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 16px;
+  box-shadow: 0 5px 16px rgba(0,0,0,0.18);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+  .floating-contact-wrapper { bottom: 18px; left: 18px; }
+  .main-btn-label { display: none; }
+  .option-label  { padding: 5px 10px; font-size: 11px; }
+  .option-icon   { width: 38px; height: 38px; font-size: 14px; }
+}

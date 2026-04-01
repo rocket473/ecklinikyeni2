@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /node_modules/
+Disallow: /build/
+Crawl-delay: 1
+
+Sitemap: https://ecklinik.com/sitemap.xml

@@ -1,0 +1,90 @@
+{
+  "dis-cekimi": {
+    "title": "Diş Çekimi",
+    "description": "Kurtarılamayan dişleri güvenli ve ağrısız şekilde çekiyoruz.",
+    "benefits": [
+      "Ağrı ve enfeksiyonu giderir.",
+      "Diş dizilimini korumaya yardımcı olur.",
+      "Gelişmiş teknoloji ile rahat tedavi."
+    ],
+    "detay": "Diş çekimi, ağızdan kurtarılamayan dişlerin çıkarılması işlemidir. Kliniğimizde bu işlemi modern anestezi teknikleri ve hassas cerrahi yöntemlerle sizlere olabildiğince ağrısız ve rahat bir şekilde gerçekleştiriyoruz. Çekim sonrası iyileşme sürecini hızlandırmak ve olası komplikasyonları önlemek için özel önerilerde bulunuyoruz.",
+    "benefitsDescription": "Diş çekimi sadece ağrıyı gidermekle kalmaz, aynı zamanda enfeksiyonun yayılmasını önleyerek genel ağız sağlığınızı korur. Özellikle ortodontik tedavi hazırlığında veya protez uygulamalarında yer açmak için önemli bir rol oynar. Modern teknikler sayesinde tedavi sonrası iyileşme süreci oldukça hızlı ve rahattır."
+  },
+  "dis-dolgusu": {
+    "title": "Diş Dolgusu",
+    "description": "Çürükleri estetik ve dayanıklı kompozit dolgularla tedavi ederek dişin fonksiyonunu geri kazandırıyoruz.",
+    "benefits": [
+      "Doğal diş rengiyle estetik görünüm.",
+      "Çürüğün ilerlemesini durdurur.",
+      "Uzun ömürlü ve dayanıklı çözüm."
+    ],
+    "detay": "Diş dolgusu, çürümüş diş dokusunun temizlenip, oluşan boşluğun dişin doğal yapısına ve rengine uygun, biyouyumlu materyallerle doldurulmasıdır. Estetik kompozit dolgular sayesinde tedavi edilen diş, doğal görünümünü korur ve çiğneme fonksiyonunu eksiksiz bir şekilde yerine getirmeye devam eder. Erken teşhis edilen çürükler, dolgu ile tedavi edilerek dişin daha büyük hasar görmesi ve kanal tedavisi gibi daha karmaşık işlemlere gerek kalması önlenir.",
+    "benefitsDescription": "Diş dolgusu, çürüklerin erken evrede tedavi edilmesini sağlayarak diş kaybını önler. Estetik dolgular, dişinizin doğal görünümünü bozmadan fonksiyonunu geri kazandırır. Bu sayede hem sağlıklı bir çiğneme yeteneğine sahip olursunuz hem de gülüşünüzdeki estetik bütünlük korunur. Düzenli kontrollerle dolgularınızın ömrü uzatılabilir."
+  },
+  "dis-beyazlatma": {
+    "title": "Diş Beyazlatma",
+    "description": "Ofis ve ev tipi beyazlatma seçenekleriyle gülüşünüze daha beyaz ve parlak bir görünüm kazandırıyoruz.",
+    "benefits": [
+      "Hızlı ve gözle görülür sonuçlar.",
+      "Özgüveni artırır.",
+      "Profesyonel ve güvenli uygulama."
+    ],
+    "detay": "Diş beyazlatma (bleaching), diş yüzeyindeki gözeneklerde biriken lekeleri temizleyerek dişlere daha beyaz ve estetik bir görünüm kazandıran bir işlemdir. Kliniğimizde diş hekimi kontrollü ofis beyazlatması ile hızlı sonuçlar alabilir veya evde kullanabileceğiniz özel hazırlanmış kalıplarla güvenli beyazlatma yapabilirsiniz. Bu işlem gülüşünüzü aydınlatarak sosyal hayatta daha olumlu ve kendine güvenen bir görünüm kazanmanıza yardımcı olur.",
+    "benefitsDescription": "Diş beyazlatma, gülüşünüzü anında dönüştüren ve özgüveninizi artıran etkili bir yöntemdir. Kahve, çay, sigara vb. kaynaklı lekeleri temizleyerek daha beyaz ve genç bir görünüm sağlar. Profesyonel uygulamalarımız diş minesine zarar vermeden güvenilir ve uzun süreli sonuçlar verir."
+  },
+  "implant-tedavisi": {
+    "title": "İmplant Tedavisi",
+    "description": "Eksik dişlerin yerine, çene kemiğine yerleştirilen titanyum vidalar ile kalıcı ve estetik çözümler sunuyoruz.",
+    "benefits": [
+      "Doğal dişe en yakın alternatiftir.",
+      "Çiğneme fonksiyonunu geri kazandırır.",
+      "Uzun vadeli ve güvenilir bir yatırımdır."
+    ],
+    "detay": "İmplant tedavisi, eksik dişlerin yerine çene kemiğine yerleştirilen, titanyumdan yapılmış yapay diş kökleridir. Bu vidaların üzerine yerleştirilen porselen kuronlar sayesinde hem estetik hem de fonksiyonel olarak doğal dişten farksız bir sonuç elde edilir. İmplantlar, komşu dişlere zarar vermeden uygulanır, çene kemiğinin erimesini önler ve size ömür boyu sürecek kalıcı bir çözüm sunar.",
+    "benefitsDescription": "İmplantlar, eksik dişlerin yerine konulmasında en modern ve kalıcı çözümdür. Doğal diş hissi ve görünümü sunarak çiğneme fonksiyonunuzu tamamen geri kazandırır. Ayrıca, çene kemiği erimesini önleyerek yüz yapınızın korunmasına yardımcı olur ve uzun yıllar sorunsuz bir kullanım sağlar."
+  },
+  "kanal-tedavi-uygulamasi": {
+    "title": "Kanal Tedavi Uygulaması",
+    "description": "Enfekte olmuş diş pulpası temizlenerek diş kurtarılır ve ağrı sonlandırılır.",
+    "benefits": [
+      "Diş çekimini önler.",
+      "Enfeksiyonun yayılmasını durdurur.",
+      "Ağrıyı kalıcı olarak giderir."
+    ],
+    "detay": "Kanal tedavisi, dişin içinde bulunan sinir ve kan damarlarını içeren pulpa dokusunun enfekte olduğu durumlarda uygulanan bir işlemdir. Enfekte pulpa dokusu çıkarılır, kanallar dezenfekte edilir ve biyouyumlu malzemelerle doldurulur. Böylece diş çekilmeden kurtarılır ve dolgu veya kuron ile fonksiyonunu yerine getirmeye devam eder.",
+    "benefitsDescription": "Kanal tedavisi, enfekte olmuş bir dişi kurtarmanın en etkili yoludur. Çekimi önleyerek doğal dişinizi ağzınızda tutmanızı sağlar. Tedavi sonrası ağrı ve enfeksiyon tamamen ortadan kalkar, komşu dişlerin kaymasını önler. Uygun bakım ile tedavi edilen diş yıllarca sağlıklı bir şekilde kullanılabilir."
+  },
+  "protez-uygulamalari": {
+    "title": "Protez Uygulamaları",
+    "description": "Çoklu diş kayıplarında fonksiyon ve estetiği geri kazandıran sabit veya hareketli protez seçenekleri sunuyoruz.",
+    "benefits": [
+      "Konuşma ve çiğnemeyi iyileştirir.",
+      "Yüz estetiğini destekler.",
+      "Kişiye özel olarak tasarlanır."
+    ],
+    "detay": "Protez, kaybolan dişlerin yerine ve çevreleyen dokuların yerine konulan yapay malzemelerdir. Çoklu diş kayıplarında sabit (kuron-köprü) veya hareketli protezler planlanabilir. Modern protezler estetik ve fonksiyon açısından tatmin edici sonuçlar verir, hastaların çiğneme ve konuşma yeteneklerini geri kazanmalarına ve daha genç ve sağlıklı bir yüz görünümü elde etmelerine yardımcı olur.",
+    "benefitsDescription": "Protez uygulamaları, eksik dişlerden kaynaklanan estetik ve fonksiyonel problemleri çözer. Çiğneme ve konuşma yeteneklerinizi geri kazandırarak yaşam kalitenizi artırır. Ayrıca yüz sarkmasını önleyerek yüz estetiğinizi destekler. Özel tasarım protezlerimizin rahat ve doğal kullanımı vardır."
+  },
+  "cocuk-dis-tedavisi": {
+    "title": "Çocuk Diş Tedavisi",
+    "description": "Pedodonti uzmanlarımızla çocukların diş sağlığını koruyor, onlara diş hekimi korkusu olmadan bir deneyim yaşatıyoruz.",
+    "benefits": [
+      "Koruyucu uygulamalarla çürükleri önler.",
+      "Eğlenceli ve pozitif bir ortam sunar.",
+      "Sağlıklı diş alışkanlıkları kazandırır."
+    ],
+    "detay": "Pedodonti (Çocuk Diş Hekimliği), bebeklikten ergenliğe kadar çocukların süt ve daimi dişlerinin sağlığını korumayı amaçlayan bir uzmanlık dalıdır. Kliniğimizde, çocukların diş hekimi korkusu yaşamaması için özel bir yaklaşımla, oyun ve eğlence dolu bir ortamda tedaviler gerçekleştirilir. Flor uygulaması, fissür örtücüler gibi koruyucu tedavilerle dişlerin çürümesi önlenir ve sağlıklı ağız hijyeni alışkanlıkları kazandırılır.",
+    "benefitsDescription": "Çocuk diş tedavisi, çocukların ağız ve diş sağlığını koruyarak gelecekteki diş sorunlarının önüne geçer. Erken yaşta edinilen doğru ağız hijyeni alışkanlıkları, ömür boyu sürecek sağlıklı bir gülüşün temelini atar. Kliniğimizdeki çocuk dostu ortam, minik hastalarımızın diş hekimi deneyimini keyifli hale getirir."
+  },
+  "dis-teli-uygulamasi": {
+    "title": "Diş Teli Uygulaması",
+    "description": "Çapraşık dişleri düzelterek hem estetik bir gülüş hem de sağlıklı bir çene yapısı sağlıyoruz.",
+    "benefits": [
+      "Estetik ve düzgün bir gülüş sağlar.",
+      "Çiğneme ve konuşmayı düzeltir.",
+      "Diş temizliğini kolaylaştırır."
+    ],
+    "detay": "Ortodontik tedavi (diş teli), çapraşık dişleri ve uyumsuz çene ilişkilerini düzelterek hem estetik bir gülüş hem de sağlıklı bir çiğneme fonksiyonu kazandırmayı hedefler. Metal braketler, şeffaf plaklar veya porselen braketler gibi birçok farklı tedavi seçeneği bulunmaktadır. Düzgün sıralanmış dişler, sadece estetik olarak değil, aynı zamanda daha kolay temizlenebildiği için diş eti hastalıkları ve çürük riskini de azaltır.",
+    "benefitsDescription": "Diş teli uygulaması, sadece estetik bir gülüş kazandırmakla kalmaz, aynı zamanda dişlerin doğru hizalanmasını sağlayarak çiğneme fonksiyonunu iyileştirir ve çene eklemi problemlerini önler. Düzgün dişler, daha kolay temizlenebildiği için çürük ve diş eti hastalığı riskini azaltır. Tedavi sonunda elde edilen sağlıklı ve estetik gülüş, özgüveninizi artırır."
+  }
+}

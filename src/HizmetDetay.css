@@ -1,0 +1,195 @@
+/* ============================================================
+   HİZMET DETAY SAYFASI
+   ============================================================ */
+
+.hizmet-detay-page {
+  background: var(--global-bg);
+  min-height: 100vh;
+  font-family: 'Outfit', sans-serif;
+}
+
+/* ─── Hero Banner ─── */
+.hizmet-detay-banner {
+  position: relative;
+  height: 65vh;
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.hizmet-detay-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.15) 50%, var(--global-bg) 100%),
+    radial-gradient(ellipse at center, transparent 30%, rgba(0,0,0,0.35) 100%);
+  z-index: 1;
+}
+
+.hizmet-detay-banner h1 {
+  position: relative;
+  z-index: 2;
+  font-size: clamp(2.4rem, 8vw, 4.5rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  text-shadow: 0 8px 40px rgba(0,0,0,0.50);
+  max-width: 800px;
+  padding: 0 24px;
+  color: #fff;
+}
+
+/* ─── Container ─── */
+.hizmet-detay-container {
+  max-width: 960px;
+  margin: -80px auto 0; /* Margin-bottom 0 yapıldı */
+  position: relative;
+  z-index: 3;
+  padding: 0 32px 100px; /* Alttaki boşluk padding ile sağlandı */
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* ─── Kutular ─── */
+.detay-kutu,
+.fayda-kutu,
+.benefits-description-kutu {
+  background: var(--global-card-bg);
+  border: 1px solid var(--global-border);
+  padding: 44px;
+  border-radius: 24px;
+  box-shadow: var(--shadow-md, 0 8px 24px rgba(0,0,0,0.09));
+  transition: all 0.35s ease;
+}
+
+.detay-kutu:hover,
+.fayda-kutu:hover,
+.benefits-description-kutu:hover {
+  border-color: var(--primary-color);
+  box-shadow: 0 20px 56px var(--primary-glow-md, rgba(7,180,180,0.14));
+}
+
+/* ─── Başlıklar ─── */
+.detay-kutu h2,
+.fayda-kutu h3,
+.benefits-description-kutu h2 {
+  font-size: 1.9rem;
+  font-weight: 900;
+  color: var(--global-text);
+  margin-bottom: 20px;
+  letter-spacing: -0.025em;
+  padding-bottom: 14px;
+  border-bottom: 2px solid var(--primary-color);
+  display: inline-block;
+}
+
+/* ─── Paragraflar ─── */
+.detay-kutu p,
+.benefits-description-kutu p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--global-text-muted);
+}
+
+/* ─── Fayda Listesi ─── */
+.fayda-kutu ul { list-style: none; padding: 0; }
+
+.fayda-kutu li {
+  font-size: 1rem;
+  color: var(--global-text-muted);
+  padding: 10px 0 10px 32px;
+  position: relative;
+  border-bottom: 1px solid var(--global-border);
+  line-height: 1.65;
+}
+
+.fayda-kutu li:last-child { border-bottom: none; }
+
+.fayda-kutu li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  top: 10px;
+  color: var(--primary-color);
+  font-weight: 900;
+  font-size: 1rem;
+}
+
+/* ─── CTA ─── */
+.hizmet-detay-cta {
+  text-align: center;
+  background: var(--global-bg-alt);
+  border: 1px solid var(--global-border);
+  padding: 48px;
+  border-radius: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.hizmet-detay-cta p {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--global-text);
+  margin-bottom: 28px;
+}
+
+.cta-buttons-container {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.cta-button {
+  padding: 13px 32px;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 1rem;
+  font-family: 'Outfit', sans-serif;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.cta-button.primary {
+  background: var(--primary-color);
+  color: #fff;
+  box-shadow: 0 6px 20px var(--primary-glow-md, rgba(7,180,180,0.22));
+}
+.cta-button.primary:hover {
+  background: var(--primary-dk, #0e7490);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 36px var(--primary-glow-lg, rgba(7,180,180,0.35));
+  color: #fff;
+}
+
+.cta-button.secondary {
+  background: transparent;
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+.cta-button.secondary:hover {
+  background: var(--primary-color);
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px var(--primary-glow-md, rgba(7,180,180,0.22));
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+  .hizmet-detay-banner { height: 55vh; }
+  .hizmet-detay-container { margin-top: -60px; padding: 0 20px; }
+  .detay-kutu, .fayda-kutu, .benefits-description-kutu { padding: 28px 22px; }
+  .hizmet-detay-cta { padding: 32px 20px; }
+  .cta-buttons-container { flex-direction: column; align-items: center; }
+  .cta-button { width: 100%; justify-content: center; }
+}
